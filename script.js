@@ -59,6 +59,45 @@
     }, 900);
   }
 
+  function saveToDatabase(path, payload) {
+    try {
+      if (!window.firebase || !firebase.database) {
+        console.warn("Firebase SDK not available. Skipping DB write for:", path);
+        return Promise.resolve(false);
+      }
+
+      var data = Object.assign(
+        {
+          createdAt: new Date().toISOString()
+        },
+        payload || {}
+      );
+
+      return firebase.database().ref(path).push(data).then(function () {
+        return true;
+      }).catch(function (error) {
+        console.error("Firebase write failed for path:", path, error);
+        return false;
+      });
+    } catch (error) {
+      console.error("saveToDatabase runtime error for path:", path, error);
+      return Promise.resolve(false);
+    }
+  }
+
+  function saveThenOpenWhatsApp(path, payload, phone, text) {
+    var timeoutMs = 1200;
+    var timeoutPromise = new Promise(function (resolve) {
+      setTimeout(function () {
+        resolve(false);
+      }, timeoutMs);
+    });
+
+    Promise.race([saveToDatabase(path, payload), timeoutPromise]).finally(function () {
+      openWhatsApp(phone, text);
+    });
+  }
+
   function initLoader() {
     var loader = byId("siteLoader");
 
@@ -282,6 +321,7 @@
       var items = getReviews();
       items.unshift(newReview);
       setReviews(items);
+      saveToDatabase("reviews", newReview);
       form.reset();
       renderReviews();
     });
@@ -830,7 +870,15 @@
           lines
         ].join("\n");
 
-        openWhatsApp(ORDER_PHONE, message);
+        var orderPayload = {
+          name: customerName,
+          phone: customerPhone,
+          address: customerAddress,
+          note: customerMessage || "",
+          items: items
+        };
+
+        saveThenOpenWhatsApp("orders", orderPayload, ORDER_PHONE, message);
         localStorage.setItem(STORAGE_KEYS.orderPlaced, "true");
         showNotice("Order confirmed.", false);
       });
@@ -872,7 +920,17 @@
         "Note: " + note
       ].join("\n");
 
-      openWhatsApp(ORDER_PHONE, text);
+      var contactPayload = {
+        name: name,
+        phone: phone || "",
+        email: email,
+        address: address,
+        subject: subject,
+        orderDetails: orderDetails,
+        note: note
+      };
+
+      saveThenOpenWhatsApp("contactRequests", contactPayload, ORDER_PHONE, text);
     });
   }
 
