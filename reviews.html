@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>body { font-family: "Manrope", sans-serif; } .brand-serif { font-family: "Playfair Display", serif; }</style>
+  <title>Reviews | Olfira Scents</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#f5f1e8] text-[#2c2418]">
+  <div class="top-bar"><span class="top-bar-text">Share your fragrance experience with Olfira Scents.</span></div>
+
+  <header class="main-nav">
+    <div class="logo-section">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24">
+          <rect x="7" y="8" width="10" height="10" rx="2"></rect>
+          <rect x="9" y="4" width="6" height="4" rx="1"></rect>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <h1 class="brand-serif">Olfira <span>Scents</span></h1>
+        <p>Luxury Fragrances</p>
+      </div>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search your signature fragrance">
+    </div>
+    <div class="account-cart">
+      <a href="account.html">Account</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <nav class="secondary-nav">
+    <ul>
+      <li class="nav-item"><a href="index.html">Home</a></li>
+      <li class="nav-item"><a href="about.html">About</a></li>
+      <li class="nav-item has-submenu"><a href="men.html" class="product-trigger" aria-haspopup="true" aria-expanded="false">Product <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-submenu">
+          <a href="men.html">Men</a>
+          <a href="women.html">Women</a>
+          <a href="oud.html">Oud</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-section review-page-section">
+    <div class="page-container review-container">
+      <div class="review-header">
+        <h2 class="section-title">Order Review and Rating</h2>
+        <p>Only customers who place an order can submit a review.</p>
+      </div>
+
+      <p id="reviewAccessMessage" class="review-access-note"></p>
+
+      <form id="reviewForm" class="review-form">
+        <label for="reviewName">Your Name</label>
+        <input id="reviewName" type="text" required>
+
+        <label for="reviewProduct">Product</label>
+        <select id="reviewProduct" required>
+          <option value="">Select Product</option>
+          <option value="Executive Gift Box">Executive Gift Box</option>
+          <option value="Royal Amber">Royal Amber</option>
+          <option value="Luxury Discovery Set">Luxury Discovery Set</option>
+          <option value="Personalized Travel Case">Personalized Travel Case</option>
+        </select>
+
+        <label for="reviewRating">Rating</label>
+        <select id="reviewRating" required>
+          <option value="">Select Rating</option>
+          <option value="5">5 / 5</option>
+          <option value="4">4 / 5</option>
+          <option value="3">3 / 5</option>
+          <option value="2">2 / 5</option>
+          <option value="1">1 / 5</option>
+        </select>
+
+        <label for="reviewText">Your Review</label>
+        <textarea id="reviewText" rows="5" required></textarea>
+
+        <button class="primary-btn" type="submit">Submit Review</button>
+      </form>
+
+      <div class="review-list-wrap">
+        <h3>Customer Reviews</h3>
+        <div id="reviewsList" class="reviews-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">(c) 2026 Olfira Scents. Crafted for timeless impressions.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

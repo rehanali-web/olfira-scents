@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Olfira Scents</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: "Manrope", sans-serif; }
+    .brand-serif { font-family: "Playfair Display", serif; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#f5f1e8] text-[#2c2418]">
+  <div class="top-bar"><span class="top-bar-text">Need help selecting a fragrance? Contact Olfira Scents.</span></div>
+
+  <header class="main-nav">
+    <div class="logo-section">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24">
+          <rect x="7" y="8" width="10" height="10" rx="2"></rect>
+          <rect x="9" y="4" width="6" height="4" rx="1"></rect>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <h1 class="brand-serif">Olfira <span>Scents</span></h1>
+        <p>Luxury Fragrances</p>
+      </div>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search your signature fragrance">
+    </div>
+    <div class="account-cart">
+      <a href="account.html">Account</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <nav class="secondary-nav">
+    <ul>
+      <li class="nav-item"><a href="index.html">Home</a></li>
+      <li class="nav-item"><a href="about.html">About</a></li>
+      <li class="nav-item has-submenu"><a href="men.html" class="product-trigger" aria-haspopup="true" aria-expanded="false">Product <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-submenu">
+          <a href="men.html">Men</a>
+          <a href="women.html">Women</a>
+          <a href="oud.html">Oud</a>
+        </div>
+      </li>
+      <li class="nav-item active-nav"><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-4 lg:px-8 py-10 lg:py-14">
+    <section class="grid lg:grid-cols-[1.2fr_0.8fr] gap-6 lg:gap-8">
+      <div class="rounded-2xl border border-[#e2d4b2] bg-[#fbf7ee] shadow-[0_12px_28px_rgba(80,62,26,0.09)] p-5 sm:p-7">
+        <p class="text-xs tracking-[0.2em] uppercase text-[#927644] font-semibold mb-2">Contact Us</p>
+        <h2 class="brand-serif text-4xl sm:text-5xl leading-tight text-[#1f170e] mb-3">Let's Talk Fragrance</h2>
+        <p class="text-[#5a4d35] mb-6">Questions about scents, gifting, delivery, or recommendations? Send us a message and our team will get back quickly.</p>
+
+        <form id="contactForm" action="#" method="post" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="name" class="block text-sm font-semibold mb-1">Full Name</label>
+              <input id="name" name="name" type="text" required class="w-full h-11 rounded-lg border border-[#d8c6a0] bg-white px-3 outline-none focus:ring-2 focus:ring-[#d9b26d]/60">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-semibold mb-1">Phone Number</label>
+              <input id="phone" name="phone" type="tel" class="w-full h-11 rounded-lg border border-[#d8c6a0] bg-white px-3 outline-none focus:ring-2 focus:ring-[#d9b26d]/60">
+            </div>
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-semibold mb-1">Email Address</label>
+            <input id="email" name="email" type="email" required class="w-full h-11 rounded-lg border border-[#d8c6a0] bg-white px-3 outline-none focus:ring-2 focus:ring-[#d9b26d]/60">
+          </div>
+
+          <div>
+            <label for="address" class="block text-sm font-semibold mb-1">Address</label>
+            <input id="address" name="address" type="text" required class="w-full h-11 rounded-lg border border-[#d8c6a0] bg-white px-3 outline-none focus:ring-2 focus:ring-[#d9b26d]/60">
+          </div>
+
+          <div>
+            <label for="orderDetails" class="block text-sm font-semibold mb-1">Order Details</label>
+            <textarea id="orderDetails" name="orderDetails" rows="3" required class="w-full rounded-lg border border-[#d8c6a0] bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-[#d9b26d]/60" placeholder="Perfume name, quantity, size, etc."></textarea>
+          </div>
+
+          <div>
+            <label for="subject" class="block text-sm font-semibold mb-1">Subject</label>
+            <select id="subject" name="subject" class="w-full h-11 rounded-lg border border-[#d8c6a0] bg-white px-3 outline-none focus:ring-2 focus:ring-[#d9b26d]/60">
+              <option>Product Recommendation</option>
+              <option>Order Support</option>
+              <option>Gift Packaging</option>
+              <option>Bulk/Corporate Inquiry</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-semibold mb-1">Note</label>
+            <textarea id="message" name="message" rows="5" required class="w-full rounded-lg border border-[#d8c6a0] bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-[#d9b26d]/60"></textarea>
+          </div>
+
+          <button type="submit" class="inline-flex items-center justify-center h-11 px-6 rounded-lg bg-[#d9b26d] text-[#1f170e] font-bold hover:bg-[#c8a25f] transition-colors">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <aside class="space-y-4">
+        <div class="rounded-2xl border border-[#e2d4b2] bg-[#fbf7ee] p-5 shadow-[0_12px_24px_rgba(80,62,26,0.08)]">
+          <h3 class="brand-serif text-3xl text-[#1f170e] mb-3">Olfira Scents</h3>
+          <div class="space-y-2 text-[#53462f]">
+            <p><span class="font-semibold text-[#1f170e]">Email:</span> support@olfirascents.com</p>
+            <p><span class="font-semibold text-[#1f170e]">Phone:</span> 03183091985</p>
+            <p><span class="font-semibold text-[#1f170e]">Hours:</span> Mon - Sat, 11:00 AM to 8:00 PM</p>
+            <p><span class="font-semibold text-[#1f170e]">Address:</span> Karachi, Pakistan</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-[#d9c397] bg-gradient-to-br from-[#efe1bf] to-[#e2c88f] p-5">
+          <p class="text-xs tracking-[0.2em] uppercase text-[#624d27] font-semibold mb-2">Quick Help</p>
+          <p class="text-[#2e2415] mb-4">Need fast assistance? Use WhatsApp or call and our support team will guide you.</p>
+          <div class="flex flex-wrap gap-2">
+            <a href="tel:03183091985" class="inline-flex items-center justify-center h-10 px-4 rounded-lg bg-[#1f170e] text-[#f6e7c5] text-sm font-semibold hover:bg-[#342615] transition-colors">Call Support</a>
+            <a href="https://wa.me/923183091985" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center h-10 px-4 rounded-lg bg-[#1f170e] text-[#f6e7c5] text-sm font-semibold hover:bg-[#342615] transition-colors">WhatsApp Support</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    (c) 2026 Olfira Scents. Crafted for timeless impressions.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
