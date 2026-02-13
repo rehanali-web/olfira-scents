@@ -16,6 +16,7 @@
     measurementId: "G-RWC3JZEB6F"
   };
 
+  
   if (!firebase.apps.length) {
     firebase.initializeApp(firebaseConfig);
   }

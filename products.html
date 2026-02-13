@@ -9,11 +9,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>body { font-family: "Manrope", sans-serif; } .brand-serif { font-family: "Playfair Display", serif; }</style>
   <title>Products | Olfira Scents</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-[#f5f1e8] text-[#2c2418]">
-  <div class="top-bar"><span class="top-bar-text">Explore premium perfumes from Olfira Scents.</span></div>
+  <div class="top-bar"><span class="top-bar-text">Explore complete premium collection from Olfira Scents.</span></div>
 
   <header class="main-nav">
     <div class="logo-section">
@@ -41,13 +40,14 @@
     <ul>
       <li class="nav-item"><a href="index.html">Home</a></li>
       <li class="nav-item"><a href="about.html">About</a></li>
-      <li class="nav-item has-submenu active-nav"><a href="men.html" class="product-trigger" aria-haspopup="true" aria-expanded="false">Product <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+      <li class="nav-item has-submenu active-nav"><a href="products.html" class="product-trigger" aria-haspopup="true" aria-expanded="false">Product <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
         <div class="nav-submenu">
           <a href="men.html">Men</a>
           <a href="women.html">Women</a>
           <a href="oud.html">Oud</a>
         </div>
       </li>
+      <li class="nav-item"><a href="gift.html">Gift</a></li>
       <li class="nav-item"><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
@@ -55,106 +55,94 @@
   <section class="page-section">
     <div class="page-container">
       <div class="products-header">
-        <h2 class="section-title">Product Collection</h2>
-        <div class="home-range-actions">
-          <a class="primary-btn" href="explore.html">Shop Gift Sets</a>
-          <div class="range-scroll-controls">
-            <button class="range-scroll-btn" type="button" data-scroll-target="products-scroll" data-scroll-dir="left" aria-label="Scroll left">&#8249;</button>
-            <button class="range-scroll-btn" type="button" data-scroll-target="products-scroll" data-scroll-dir="right" aria-label="Scroll right">&#8250;</button>
-          </div>
+        <h2 class="section-title">All Products</h2>
+      </div>
+
+      <div class="rounded-xl border border-[#decfae] bg-[#fffaf0] p-4 sm:p-5 mb-5">
+        <p class="text-sm font-semibold mb-2 text-[#2b2115]">Category Options</p>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="men.html" class="h-10 px-4 rounded-lg bg-[#1f170e] text-[#f6e7c5] text-sm font-semibold inline-flex items-center justify-center">Men</a>
+          <a href="women.html" class="h-10 px-4 rounded-lg bg-[#1f170e] text-[#f6e7c5] text-sm font-semibold inline-flex items-center justify-center">Women</a>
+          <a href="oud.html" class="h-10 px-4 rounded-lg bg-[#1f170e] text-[#f6e7c5] text-sm font-semibold inline-flex items-center justify-center">Oud</a>
+          <select id="productPriceFilter" class="h-10 px-3 rounded-lg border border-[#d7c49b] bg-white text-sm font-semibold text-[#2b2115] outline-none">
+            <option value="all">All Prices</option>
+            <option value="0-3000">Up to 3000</option>
+            <option value="3001-5000">3001-5000</option>
+            <option value="5001-7000">5001-7000</option>
+            <option value="7001-12000">7001-12000</option>
+          </select>
         </div>
       </div>
 
-      <div class="product-filter-box" id="productFilterBox">
-        <div class="filter-group">
-          <p class="filter-title">Category</p>
-          <div class="filter-chips">
-            <button class="filter-chip active-chip" type="button" data-filter-category="all">All</button>
-            <button class="filter-chip" type="button" data-filter-category="male">Male</button>
-            <button class="filter-chip" type="button" data-filter-category="female">Female</button>
-            <button class="filter-chip" type="button" data-filter-category="oud">Oud</button>
+      <div class="space-y-7">
+        <div class="product-catalog-group">
+          <h3 class="brand-serif text-3xl mb-3 text-[#1f170e]">Men</h3>
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-4">
+            <article class="product-card"><img src="image/1.png" alt="Mystic Essence"><div class="content"><h3>Mystic Essence</h3><p class="price">PKR 4,500</p></div></article>
+            <article class="product-card"><img src="image/3.png" alt="Golden Amber"><div class="content"><h3>Golden Amber</h3><p class="price">PKR 4,800</p></div></article>
+            <article class="product-card"><img src="image/5.png" alt="Velvet Noir"><div class="content"><h3>Velvet Noir</h3><p class="price">PKR 5,500</p></div></article>
+            <article class="product-card"><img src="image/7.png" alt="Royal Musk"><div class="content"><h3>Royal Musk</h3><p class="price">PKR 4,700</p></div></article>
+            <article class="product-card"><img src="image/9.png" alt="Emerald Legend"><div class="content"><h3>Emerald Legend</h3><p class="price">PKR 2,100</p></div></article>
+
+            <article class="product-card"><img src="image/11.png" alt="Mystic Essence"><div class="content"><h3>Mystic Essence</h3><p class="price">PKR 4,500</p></div></article>
+            <article class="product-card"><img src="image/13.png" alt="Golden Amber"><div class="content"><h3>Golden Amber</h3><p class="price">PKR 4,800</p></div></article>
+            <article class="product-card"><img src="image/15.png" alt="Velvet Noir"><div class="content"><h3>Velvet Noir</h3><p class="price">PKR 5,500</p></div></article>
+            <article class="product-card"><img src="image/17.png" alt="Royal Musk"><div class="content"><h3>Royal Musk</h3><p class="price">PKR 4,700</p></div></article>
+            <article class="product-card"><img src="image/19.png" alt="Emerald Legend"><div class="content"><h3>Emerald Legend</h3><p class="price">PKR 5,100</p></div></article>
+
+            <article class="product-card"><img src="image/2.png" alt="Mystic Essence"><div class="content"><h3>Mystic Essence</h3><p class="price">PKR 4,500</p></div></article>
+            <article class="product-card"><img src="image/4.png" alt="Golden Amber"><div class="content"><h3>Golden Amber</h3><p class="price">PKR 4,800</p></div></article>
+            <article class="product-card"><img src="image/6.png" alt="Velvet Noir"><div class="content"><h3>Velvet Noir</h3><p class="price">PKR 5,500</p></div></article>
+            <article class="product-card"><img src="image/8.png" alt="Royal Musk"><div class="content"><h3>Royal Musk</h3><p class="price">PKR 4,700</p></div></article>
+            <article class="product-card"><img src="image/10.png" alt="Emerald Legend"><div class="content"><h3>Emerald Legend</h3><p class="price">PKR 5,100</p></div></article>
           </div>
         </div>
 
-        <div class="filter-group">
-          <p class="filter-title">Price</p>
-          <div class="filter-chips">
-            <button class="filter-chip active-chip" type="button" data-filter-price="all">All Prices</button>
-            <button class="filter-chip" type="button" data-filter-price="0-1500">Up to 1500</button>
-            <button class="filter-chip" type="button" data-filter-price="1501-2000">1501-2000</button>
-            <button class="filter-chip" type="button" data-filter-price="2001-3000">2001-3000</button>
+        <div class="product-catalog-group">
+          <h3 class="brand-serif text-3xl mb-3 text-[#1f170e]">Women</h3>
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-4">
+            <article class="product-card"><img src="image/w1.png" alt="Lily Blossom"><div class="content"><h3>Lily Blossom</h3><p class="price">PKR 1,800</p></div></article>
+            <article class="product-card"><img src="image/w2.png" alt="Rose Petal"><div class="content"><h3>Rose Petal</h3><p class="price">PKR 3,200</p></div></article>
+            <article class="product-card"><img src="image/w3.png" alt="Daisy Charm"><div class="content"><h3>Daisy Charm</h3><p class="price">PKR 2,900</p></div></article>
+            <article class="product-card"><img src="image/w4.png" alt="Peach Blossom"><div class="content"><h3>Peach Blossom</h3><p class="price">PKR 3,700</p></div></article>
+            <article class="product-card"><img src="image/w5.png" alt="Cherry Kiss"><div class="content"><h3>Cherry Kiss</h3><p class="price">PKR 2,400</p></div></article>
+
+            <article class="product-card"><img src="image/w6.png" alt="Lily Blossom"><div class="content"><h3>Lily Blossom</h3><p class="price">PKR 3,000</p></div></article>
+            <article class="product-card"><img src="image/w7.png" alt="Rose Petal"><div class="content"><h3>Rose Petal</h3><p class="price">PKR 2,800</p></div></article>
+            <article class="product-card"><img src="image/w8.png" alt="Daisy Charm"><div class="content"><h3>Daisy Charm</h3><p class="price">PKR 1,950</p></div></article>
+            <article class="product-card"><img src="image/w9.png" alt="Peach Blossom"><div class="content"><h3>Peach Blossom</h3><p class="price">PKR 3,900</p></div></article>
+            <article class="product-card"><img src="image/w10.png" alt="Cherry Kiss"><div class="content"><h3>Cherry Kiss</h3><p class="price">PKR 2,600</p></div></article>
+
+            <article class="product-card"><img src="image/w11.png" alt="Lily Blossom"><div class="content"><h3>Lily Blossom</h3><p class="price">PKR 3,300</p></div></article>
+            <article class="product-card"><img src="image/w12.png" alt="Rose Petal"><div class="content"><h3>Rose Petal</h3><p class="price">PKR 2,100</p></div></article>
+            <article class="product-card"><img src="image/w13.png" alt="Daisy Charm"><div class="content"><h3>Daisy Charm</h3><p class="price">PKR 1,750</p></div></article>
+            <article class="product-card"><img src="image/w14.png" alt="Peach Blossom"><div class="content"><h3>Peach Blossom</h3><p class="price">PKR 3,850</p></div></article>
+            <article class="product-card"><img src="image/w15.png" alt="Cherry Kiss"><div class="content"><h3>Cherry Kiss</h3><p class="price">PKR 2,950</p></div></article>
           </div>
         </div>
-      </div>
 
-      <p class="product-result-text" id="productResultText"></p>
+        <div class="product-catalog-group">
+          <h3 class="brand-serif text-3xl mb-3 text-[#1f170e]">Oud</h3>
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-4">
+            <article class="product-card"><img src="image/oud1.png" alt="Royal Amber Oud"><div class="content"><h3>Royal Amber Oud</h3><p class="price">PKR 5,200</p></div></article>
+            <article class="product-card"><img src="image/oud2.png" alt="Sultan's Desire"><div class="content"><h3>Sultan's Desire</h3><p class="price">PKR 5,800</p></div></article>
+            <article class="product-card"><img src="image/oud3.png" alt="Midnight Oud Elixir"><div class="content"><h3>Midnight Oud Elixir</h3><p class="price">PKR 6,400</p></div></article>
+            <article class="product-card"><img src="image/oud4.png" alt="Desert Gold Essence"><div class="content"><h3>Desert Gold Essence</h3><p class="price">PKR 6,900</p></div></article>
+            <article class="product-card"><img src="image/oud5.png" alt="Oud Al Majestic"><div class="content"><h3>Oud Al Majestic</h3><p class="price">PKR 7,300</p></div></article>
 
-      <div class="products-grid product-live-grid page-scroll-grid" id="products-scroll">
-        <article class="product-card live-product-card" data-category="male" data-price="1290">
-          <img src="image/image.png" alt="Urban Musk">
-          <div class="content">
-            <h3>Urban Musk</h3>
-            <p class="price">PKR 1,290</p>
-          </div>
-        </article>
-        <article class="product-card live-product-card" data-category="male" data-price="1750">
-          <img src="image/image.png" alt="Ocean Steel">
-          <div class="content">
-            <h3>Ocean Steel</h3>
-            <p class="price">PKR 1,750</p>
-          </div>
-        </article>
-        <article class="product-card live-product-card" data-category="male" data-price="2450">
-          <img src="image/image.png" alt="Royal Amber Intense">
-          <div class="content">
-            <h3>Royal Amber Intense</h3>
-            <p class="price">PKR 2,450</p>
-          </div>
-        </article>
+            <article class="product-card"><img src="image/oud6.png" alt="Imperial Musk Oud"><div class="content"><h3>Imperial Musk Oud</h3><p class="price">PKR 7,800</p></div></article>
+            <article class="product-card"><img src="image/oud7.png" alt="Velvet Oud Royale"><div class="content"><h3>Velvet Oud Royale</h3><p class="price">PKR 8,200</p></div></article>
+            <article class="product-card"><img src="image/oud8.png" alt="Golden Mirage Oud"><div class="content"><h3>Golden Mirage Oud</h3><p class="price">PKR 8,600</p></div></article>
+            <article class="product-card"><img src="image/oud9.png" alt="Oud Al Sultan"><div class="content"><h3>Oud Al Sultan</h3><p class="price">PKR 9,100</p></div></article>
+            <article class="product-card"><img src="image/oud10.png" alt="Mystic Oud Reserve"><div class="content"><h3>Mystic Oud Reserve</h3><p class="price">PKR 9,500</p></div></article>
 
-        <article class="product-card live-product-card" data-category="female" data-price="1490">
-          <img src="image/image.png" alt="Blush Bloom">
-          <div class="content">
-            <h3>Blush Bloom</h3>
-            <p class="price">PKR 1,490</p>
+            <article class="product-card"><img src="image/oud11.png" alt="Arabian Night Oud"><div class="content"><h3>Arabian Night Oud</h3><p class="price">PKR 9,800</p></div></article>
+            <article class="product-card"><img src="image/oud12.png" alt="Oud Al Kareem"><div class="content"><h3>Oud Al Kareem</h3><p class="price">PKR 6,700</p></div></article>
+            <article class="product-card"><img src="image/oud13.png" alt="Shadow Oud Intense"><div class="content"><h3>Shadow Oud Intense</h3><p class="price">PKR 7,400</p></div></article>
+            <article class="product-card"><img src="image/oud14.png" alt="Black Crown Oud"><div class="content"><h3>Black Crown Oud</h3><p class="price">PKR 8,900</p></div></article>
+            <article class="product-card"><img src="image/oud15.png" alt="Supreme Oud Legacy"><div class="content"><h3>Supreme Oud Legacy</h3><p class="price">PKR 10,000</p></div></article>
           </div>
-        </article>
-        <article class="product-card live-product-card" data-category="female" data-price="1890">
-          <img src="image/image.png" alt="Velvet Rose">
-          <div class="content">
-            <h3>Velvet Rose</h3>
-            <p class="price">PKR 1,890</p>
-          </div>
-        </article>
-        <article class="product-card live-product-card" data-category="female" data-price="2790">
-          <img src="image/image.png" alt="Moonlight Pearl">
-          <div class="content">
-            <h3>Moonlight Pearl</h3>
-            <p class="price">PKR 2,790</p>
-          </div>
-        </article>
-
-        <article class="product-card live-product-card" data-category="oud" data-price="1500">
-          <img src="image/image.png" alt="Oud Classic">
-          <div class="content">
-            <h3>Oud Classic</h3>
-            <p class="price">PKR 1,500</p>
-          </div>
-        </article>
-        <article class="product-card live-product-card" data-category="oud" data-price="2200">
-          <img src="image/image.png" alt="Desert Oud">
-          <div class="content">
-            <h3>Desert Oud</h3>
-            <p class="price">PKR 2,200</p>
-          </div>
-        </article>
-        <article class="product-card live-product-card" data-category="oud" data-price="2990">
-          <img src="image/image.png" alt="Sultan Oud">
-          <div class="content">
-            <h3>Sultan Oud</h3>
-            <p class="price">PKR 2,990</p>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
@@ -168,19 +156,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
