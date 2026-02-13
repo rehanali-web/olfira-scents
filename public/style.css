@@ -291,7 +291,7 @@ video {
 
 .hero-image {
   width: 100%;
-  height: clamp(280px, 52vw, 580px);
+  height: clamp(320px, 54vw, 600px);
   object-fit: cover;
   object-position: center 56%;
   display: block;
@@ -301,7 +301,6 @@ video {
 
 .hero-banner {
   position: relative;
-  line-height: 0;
   overflow: hidden;
   background: #111;
 }
@@ -317,6 +316,7 @@ video {
   padding: clamp(18px, 4vw, 54px);
   background: linear-gradient(90deg, rgba(13, 11, 8, 0.72) 0%, rgba(13, 11, 8, 0.45) 42%, rgba(13, 11, 8, 0.06) 100%);
   color: #f6e7c4;
+  line-height: 1.35;
 }
 
 .hero-kicker {
@@ -340,19 +340,22 @@ video {
 }
 
 .hero-cta {
-  margin-top: 6px;
+  margin-top: 10px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 150px;
-  height: 46px;
-  border-radius: 10px;
+  min-width: 210px;
+  height: 100px;
+  padding: 0 28px;
+  border-radius: 4px;
   text-decoration: none;
-  font-weight: 800;
-  letter-spacing: 0.02em;
+  font-weight: 900;
+  font-size: 21px;
+  line-height: 1;
+  letter-spacing: 0.03em;
   background: #e2b96f;
   color: #1f170d;
-  box-shadow: 0 10px 20px rgba(108, 79, 21, 0.26);
+  box-shadow: 0 12px 24px rgba(108, 79, 21, 0.3);
   transition: 0.25s ease;
 }
 
@@ -1843,7 +1846,7 @@ body,
   }
 
   .hero-image {
-    height: clamp(260px, 50vw, 480px);
+    height: clamp(290px, 50vw, 500px);
   }
 
   .hero-overlay h2 {
@@ -2105,9 +2108,9 @@ body,
   }
 
   .hero-cta {
-    min-width: 130px;
-    height: 42px;
-    font-size: 14px;
+    min-width: 160px;
+    height: 54px;
+    font-size: 16px;
   }
 
   .primary-btn {
